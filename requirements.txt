@@ -19,7 +19,7 @@ SQLAlchemy==2.0.40
 urllib3==2.5.0
 WTForms==3.1.2
 PyJWT==2.10.1
-virtualenv==20.26.6
+virtualenv==20.36.1
 psycopg2-binary
 gunicorn
 Python-dotenv
